@@ -12,9 +12,9 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "axios": "^1.12.2",
+    "axios": "^1.22.0",
     "colors": "^1.4.0",
     "dotenv": "^17.2.3",
-    "inquirer": "^7.3.3"
+    "inquirer": "^16.0.2"
   }
 }
